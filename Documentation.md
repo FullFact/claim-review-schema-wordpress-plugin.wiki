@@ -12,7 +12,7 @@ This document will cover the installation and set up of the Claim Review Plugin 
 ## Github Installation
 This installation assumes that the plugin is not present on the WordPress.org repository.
 
-1. Download the plugin zip file found here: 
+1. Download the plugin zip file found here: https://downloads.wordpress.org/plugin/claim-review-schema.zip
 1. Log into WordPress as a user with administrator privileges
 1. Go to your Dashboard 
 1. Go to Plugins > Add New
