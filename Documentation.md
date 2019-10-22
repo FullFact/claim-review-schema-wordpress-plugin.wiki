@@ -23,6 +23,8 @@ This installation assumes that the plugin is not present on the WordPress.org re
 ## Set up Plugin
 Before the plugin will work effectively, it needs to be set up. This can be done as an administrator by going to Settings > Claim Review Schema Settings. You should get a page that looks like this:
 
+![](https://user-images.githubusercontent.com/6059732/67297673-201bf480-f4e2-11e9-942d-9ae0792a2d12.png)
+
 There are two kinds of setting. Here are the instructions for each one. 
 
 ### Your Organisation Settings
@@ -52,6 +54,8 @@ Go to any Post (or other post type you selected in the previous step of this gui
 
 In the new WordPress editor, it will look something like this:
 
+![](https://user-images.githubusercontent.com/6059732/67297676-20b48b00-f4e2-11e9-8b35-11ba4d908ad7.png)
+
 By default, it will show only one Claim Review box with the minimum required fields necessary. You can also choose to add optional fields by pressing “More Fields”. You can add any number of Claim Review boxes depending on how many claims your fact check covers. Add a new one by pressing “Add a New Claim”
 
 Here’s what each field means:-
@@ -71,5 +75,7 @@ Here’s what each field means:-
 Once you’ve filled in all the fields, click “Publish”. The schema will be added to your fact check’s code automatically.
 
 You can test whether the schema appears by using Google’s Structured Data tool: https://search.google.com/structured-data/testing-tool/. If set up correctly you should see the “ClaimReview” displayed in the “Detected” side of the screen. Click on it to expand your view and see how the data is structured. Be sure to correct any errors or warnings you see.
+
+![](https://user-images.githubusercontent.com/6059732/67297677-20b48b00-f4e2-11e9-9972-50791cd17060.png)
 
 You can edit your claim review schema by going back into your post, and editing the fields. If it’s being shown incorrectly elsewhere e.g. Google or Facebook, and you’ve corrected it in your post, it may take some time to correct itself on Google or Facebook. It depends on those organisations updating what they have. If you have any problems feel free to reach out to mevan@fullfact.org. 
