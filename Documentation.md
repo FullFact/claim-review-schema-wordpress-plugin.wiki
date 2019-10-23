@@ -36,7 +36,7 @@ Your Organisation settings is site wide and only need to be set up once. Organis
 * **Max Rating**: This is optional. You can use a numerical scale for fact checking articles. If you choose to use this, this will be the highest (100% true) rating for the scale. Should you wish to disable this, put -1 in this field.
 * **Min Rating**: Optional. Similarly this will be the lowest (100% false) rating for the scale. Should you wish to disable this, put -1 in this field.
 
-Regarding the Minimum and Maximum Ratings, should you set this to be a number, on the individual posts, an extra box is added to the claim review form called “Numeric Rating”. You can see an example of this in the image below. In this instance the rating range is between 1 and 5.
+If you set the Minimum and Maximum Ratings to a number, an extra box is added to the Claim Review form on the individual posts, called “Numeric Rating”. You can see an example of this in the image below. In this instance the rating range is between 1 and 5.
 
 ### Display Settings
 Display Settings control all posts where the claim review form is displayed. 
