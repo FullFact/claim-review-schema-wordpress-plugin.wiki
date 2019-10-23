@@ -10,7 +10,7 @@ This document will cover the installation and set up of the Claim Review Plugin 
 1. Click “Install Now”
 1. Click “Activate”
 
-NB: You Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update your PHP here: https://wordpress.org/support/update-php/
+NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update your PHP here: https://wordpress.org/support/update-php/
 
 ## Github Installation
 This installation assumes that the plugin is not present on the WordPress.org repository.
@@ -23,7 +23,7 @@ This installation assumes that the plugin is not present on the WordPress.org re
 1. Find the zip file which contains the plugin on your system that you downloaded, and click “Install Now”
 1. Once installed, click “Activate Plugin”
 
-NB: You Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update your PHP here: https://wordpress.org/support/update-php/
+NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update your PHP here: https://wordpress.org/support/update-php/
 
 ## Set up Plugin
 Before the plugin will work effectively, it needs to be set up. This can be done as an administrator by going to Settings > Claim Review Schema Settings. You should get a page that looks like this:
