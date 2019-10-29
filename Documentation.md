@@ -1,8 +1,12 @@
 # Claim Review Schema Plugin - Documentation
 This document will cover the installation and set up of the Claim Review Plugin for Full Fact and other fact checkers using WordPress.
 
-## WordPress Installation
+## Installation
+You have two options for installation: via WordPress or Github.
 
+NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update PHP here: https://wordpress.org/support/update-php/
+
+### WordPress Installation
 1. Log into WordPress as a user with administrator privileges
 1. Go to your Dashboard 
 1. Go to Plugins > Add New
@@ -10,9 +14,7 @@ This document will cover the installation and set up of the Claim Review Plugin 
 1. Click “Install Now”
 1. Click “Activate”
 
-NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update PHP here: https://wordpress.org/support/update-php/
-
-## Github Installation
+### Github Installation
 This installation assumes that the plugin is not present on the WordPress.org repository.
 
 1. Download the plugin zip file found here: https://downloads.wordpress.org/plugin/claim-review-schema.zip
@@ -23,17 +25,15 @@ This installation assumes that the plugin is not present on the WordPress.org re
 1. Find the zip file which contains the plugin on your system that you downloaded, and click “Install Now”
 1. Once installed, click “Activate Plugin”
 
-NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update PHP here: https://wordpress.org/support/update-php/
-
-## Set up Plugin
+## Set up the plugin
 Before the plugin will work effectively, it needs to be set up. This can be done as an administrator by going to Settings > Claim Review Schema Settings. You should get a page that looks like this:
 
 ![](https://user-images.githubusercontent.com/6059732/67297673-201bf480-f4e2-11e9-942d-9ae0792a2d12.png)
 
-There are two kinds of setting. Here are the instructions for each one. 
+These settings are site wide and only need to be set up once. 
 
-### Your Organisation Settings
-Your Organisation settings is site wide and only need to be set up once. Organisation settings affect every post, so it’s important to make sure these are correct.
+### Your Organisation Details
+These settings affect every post, so it’s important to make sure these are correct.
 
 * **Organisation Name**: This is your fact checking organisation’s name, e.g. Teyit
 * **Organisation URL**: This is your fact checking organisation’s URL - usually your home page e.g. https://teyit.org/
@@ -44,13 +44,13 @@ Your Organisation settings is site wide and only need to be set up once. Organis
 If you set the Minimum and Maximum Ratings to a number, an extra box is added to the Claim Review form on the individual posts, called “Numeric Rating”. You can see an example of this in the image below. In this instance the rating range is between 1 and 5.
 
 ### Display Settings
-Display Settings control all posts where the claim review form is displayed. 
+Display Settings allow you to pick which Post Types to apply Claim Review to.
 
-In a default WordPress installation Display Settings are used for Posts and Pages, but not media. 
+If you use the Post Type ‘Posts’ for writing your fact check articles, tick that box only. 
 
-Depending on your existing WordPress plugins and installations, you might have other post types. For example, some blogs have research papers, where the post type might be named ‘Research Papers’. You could choose to add the claim review form to those too. It’s your choice where the box is displayed, as long as the post type is used to review specific claims.
+Some sites have other Post Types, like ‘Research Papers’. If you have other post types which you use to publish fact checks, tick those too.
 
-This guide assumes you’re adding it to a “Post”.
+This guide assumes you are adding it to a “Post”.
 
 ## Adding the Claim Review Schema to a Post
 Adding the Claim Review Schema to any post is simple. 
