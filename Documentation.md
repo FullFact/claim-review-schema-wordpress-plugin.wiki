@@ -4,7 +4,7 @@ This document will cover the installation and set up of the Claim Review Plugin 
 ## Installation
 You have two options for installation: via WordPress or Github.
 
-NB: Your Wordpress site will need to run PHP 7.0 or higher to be able to install this plugin. Learn how to update PHP here: https://wordpress.org/support/update-php/
+NB: This plugin was built on a server with PHP 7.0 running. It has been tested on a PHP 5.6 server and it works as intended, however we'd recommend that it's run on a server with a minimum of PHP 7.0. Support will only be provided with servers that run a minimum of PHP 7.0, as it becomes hard to maintain. For instructions on how to upgrade PHP to 7.0, [please read this guide from WordPress](https://wordpress.org/support/update-php/).
 
 ### WordPress Installation
 1. Log into WordPress as a user with administrator privileges
